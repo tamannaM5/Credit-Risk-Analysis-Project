@@ -1,0 +1,65 @@
+{
+  "selected_model": "Random Forest",
+  "selection_metric": "Validation PR-AUC",
+  "validation_pr_auc": 0.11897452702899278,
+  "validation_roc_auc": 0.7180539584254755,
+  "threshold_selected_on_validation": 0.26,
+  "threshold_objective": "F2 score",
+  "validation_f2": 0.34265103697024346,
+  "validation_precision_at_threshold": 0.11030478955007257,
+  "validation_recall_at_threshold": 0.7238095238095238,
+  "test_prevalence_baseline_pr_auc": 0.061011040092969204,
+  "test_metrics_at_0_5": {
+    "Accuracy": 0.8878558977338756,
+    "Balanced_Accuracy": 0.6018947430457331,
+    "Precision": 0.19863013698630136,
+    "Recall": 0.2761904761904762,
+    "F1": 0.23107569721115537,
+    "F2": 0.25618374558303886,
+    "ROC_AUC": 0.7464757190004716,
+    "PR_AUC": 0.16604545993791,
+    "Brier_Score": 0.10152850183591829
+  },
+  "test_metrics_at_validation_threshold": {
+    "Accuracy": 0.6217315514235909,
+    "Balanced_Accuracy": 0.682811763319189,
+    "Precision": 0.11221590909090909,
+    "Recall": 0.7523809523809524,
+    "F1": 0.19530284301606923,
+    "F2": 0.351423487544484,
+    "ROC_AUC": 0.7464757190004716,
+    "PR_AUC": 0.16604545993791,
+    "Brier_Score": 0.10152850183591829
+  },
+  "split_sizes": {
+    "train": 5161,
+    "validation": 1720,
+    "test": 1721
+  },
+  "class_counts": {
+    "train": {
+      "0": 4845,
+      "1": 316
+    },
+    "validation": {
+      "0": 1615,
+      "1": 105
+    },
+    "test": {
+      "0": 1616,
+      "1": 105
+    }
+  },
+  "excluded_features": [
+    "SK_ID_CURR",
+    "TARGET",
+    "CODE_GENDER"
+  ],
+  "limitations": [
+    "Small subset: 8,602 rows, not the full original Home Credit training set.",
+    "No independent external validation dataset.",
+    "Predicted probabilities have not been calibrated; do not interpret as calibrated PDs.",
+    "Previous-application file has zero matching applicant IDs and is not used.",
+    "No causal interpretation, fairness certification, regulatory validation, or production approval."
+  ]
+}

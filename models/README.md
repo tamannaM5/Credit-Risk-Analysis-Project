@@ -1,0 +1,1 @@
+The fitted model is generated locally by `python -m src.train` after placing the permitted application dataset at `data/updates_application_dataset.csv`. Model binaries are excluded from public sharing by default because they are derived from the training data.
